@@ -4,26 +4,32 @@ The following page is a list of all of the scripts within the game and what thei
 
 ## Debug  
 
-## Debug  
+## Filters  
 
-## Debug  
+## Fish  
 
-## Debug  
+## GameState  
 
-## Debug  
+## Managers  
 
-## Debug  
+## Other  
 
-## Debug  
+## OutfitPresets  
 
-## Debug  
+## Placement  
 
-## Debug  
+## Static Scripts  
 
-## Debug  
+## Towers  
 
-## Debug  
+## UI  
 
-## Debug  
+## Upgrading  
 
-## Debug  
+## Utilities  
+
+## VectorField  
+
+*FishPath*  
+
+*FishTrajectories*
