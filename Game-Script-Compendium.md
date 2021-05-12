@@ -7,6 +7,19 @@ The following page is a list of all of the scripts within the game and what thei
 ## Filters (as in scripts that filter which fish get through)  
 
 ## Fish  
+*Fish* - Monobehavior Class that controls a single fish. Every fish that spawns in the game has this script attached and it includes various items such as the total energy of the fish, movement and rotation speed, and references to other fish classes like a FishGenome.  
+
+*FishGenome* - Script that defines a basic genome for a fish to possess. This genome handles both the fish's biological sex and the fish's size.   
+
+*FishGenomeUtilities* - Script with a series of utility functions mainly aimed at creating a new generation of fish at the end of each round. Also has functions for getting every fish of a particular type (small, medium, and large) and returning them as a list.  
+
+*FishPrefabConfig* - A script that determines which fish should be spawned in based on the results of the FishGenomeUtilities functions. Given a list of fish to spawn in, this script will determine which Unity project prefab matches each fish's genome so each fish has the correct appearance.  
+
+*FishSchool* - Script that manages commands and calculations for the entire, current fish population. This includes spawning in fish using the FishGenomeUtilities functions and the FishPrefabConfig script, commanding every fish to move, and updating / removing fish in the event they have been caught or have died.  
+
+*Population* - Script that keeps a list of the latest population of fish each round by emptying the list from the prior round that remain and filling the list with what fish have been spawned by the FishGenomeUtilities script functions.  
+
+*RandomizeColor_Interval* - Script that randomly assigns various colors and appearance features to fish.  
 
 ## GameState  
 
