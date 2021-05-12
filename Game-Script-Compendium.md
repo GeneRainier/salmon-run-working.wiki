@@ -4,7 +4,7 @@ The following page is a list of all of the scripts within the game and what thei
 
 ## Debug  
 
-## Filters  
+## Filters (as in scripts that filter which fish get through)  
 
 ## Fish  
 
@@ -22,7 +22,7 @@ The following page is a list of all of the scripts within the game and what thei
 
 ## Towers  
 
-## UI  
+## UI (User Interface)  
 
 ## Upgrading  
 
@@ -30,6 +30,7 @@ The following page is a list of all of the scripts within the game and what thei
 
 ## VectorField  
 
+## Miscellaneous Scripts (Scripts not currently stored in any sub folder)
 *FishPath*  
 
 *FishTrajectories*
