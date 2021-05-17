@@ -106,10 +106,7 @@ The following page is a list of all of the scripts within the game and what thei
 
 *EndGame* - In progress script that is aimed at handling the ending of a game whether via win or lose.
 
-## VectorField  
-**
-
 ## Miscellaneous Scripts (Scripts not currently stored in any sub folder)
-*FishPath*  
+*FishPath* -   
 
 *FishTrajectories*
