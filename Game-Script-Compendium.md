@@ -68,9 +68,18 @@ The following page is a list of all of the scripts within the game and what thei
 *ColorPreset* - Scriptable Object that can be applied to each tower to define what colors the tower should have for each body part (hair, skin, clothes, etc.).
 
 ## Placement  
+*IDragAndDropObjects* - Interface for all towers in the game that the TowerBase class inherits from. Provides shared variables and functions regarding placing towers into the scene from the UI menu.  
 
+*DamPlacementLocation* - Script that handles the placement of a dam when it is being dragged and dropped into the scene.  
+
+*SealionSpawner* - Script handles the spawning of a sealion into the game scene after the dam has been placed by a player.
 
 ## Static Scripts  
+*GameObjectFunctions* - Series of generic functions that can be used by a variety of game objects for convenience such as smooth movement and rotation as well as acquiring the center of a game object.  
+
+*InputFunctions* - Series of helpful functions regarding input, mainly mouse movement, to track user movement and quickly convert screen space to Unity space.  
+
+*UtilityFunctions* - A script of helpful utility functions. Mostly consists of math calculations such as Lerps and clamps that are difficult to write repeatedly. Also includes more complicated string hashing and GUID generation. 
 
 ## Towers  
 
