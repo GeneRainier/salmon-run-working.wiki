@@ -60,6 +60,9 @@ The following page is a list of all of the scripts within the game and what thei
 *PlacementVisualizationManager* - For objects, such as dams, this script shows a transparent visual in the scene via the DamPlacementLocation script to show where a player may place a dam in the level.
 
 ## Other  
+*IPauseable* - Interface for objects that can be paused and resumed by the game. This is used rather than a simple use of Time.timeScale because some objects (e.g. the camera motion) should never be paused, while others (like fish & towers) should be.  
+
+*SpawningGrounds* - Script placed on the final destination of the salmon. This represents the place the salmon are trying to reach to spawn. This script handles much of the counting associated with the stats screen by tracking the genomes of the fish that come in contact with it.
 
 ## OutfitPresets  
 
