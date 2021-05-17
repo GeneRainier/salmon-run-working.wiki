@@ -95,10 +95,19 @@ The following page is a list of all of the scripts within the game and what thei
 ## UI (User Interface)  
 
 ## Upgrading  
+*UpgradeUI* - Script that tracks whether or not UI elements relevant to upgrades and tower switching (such as switching out different dam ladders) should be selectable / enable or not.  
+
+*PanelSwitching* - Script that simply ensures that the correct panel is in front by way of setting the panel to be on top of other panels.  
 
 ## Utilities  
+*SetActiveUtils* - Script to allow game objects and all their respective children to be set to active.  
+
+*Layers* - Script that contains string names for various layers game objects are placed on in the game scene. There is also a function to move a game object and its respective children to a particular layer.  
+
+*EndGame* - In progress script that is aimed at handling the ending of a game whether via win or lose.
 
 ## VectorField  
+**
 
 ## Miscellaneous Scripts (Scripts not currently stored in any sub folder)
 *FishPath*  
