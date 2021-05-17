@@ -82,6 +82,15 @@ The following page is a list of all of the scripts within the game and what thei
 *UtilityFunctions* - A script of helpful utility functions. Mostly consists of math calculations such as Lerps and clamps that are difficult to write repeatedly. Also includes more complicated string hashing and GUID generation. 
 
 ## Towers  
+*TowerBase* - Base class used by all towers. Implements Drag and Drop interface, Pauseable Interface, and basic application of the towers effect over a given range.  
+
+*TowerRangeEffect* - Script that handles all the details of a tower's range including how large that range is and whether something is within that range or not. Mainly, this is to handle visuals of where the tower will affect other game objects when it is being place in the scene.  
+
+*AnglerTower* - Script that defines an angler. This includes, their range, catch rates, cost, and any abstract implementations from TowerBase.  
+
+*RangerTower* - Script that defines a ranger. This includes, their range, modification rates to anglers, cost, and any abstract implementations from TowerBase.  
+
+*SealionTower* - Script that defines a sealion. This includes, their range, catch rates, turns until arrival after a dam is placed, and any abstract implementations from TowerBase.  
 
 ## UI (User Interface)  
 
