@@ -65,8 +65,10 @@ The following page is a list of all of the scripts within the game and what thei
 *SpawningGrounds* - Script placed on the final destination of the salmon. This represents the place the salmon are trying to reach to spawn. This script handles much of the counting associated with the stats screen by tracking the genomes of the fish that come in contact with it.
 
 ## OutfitPresets  
+*ColorPreset* - Scriptable Object that can be applied to each tower to define what colors the tower should have for each body part (hair, skin, clothes, etc.).
 
 ## Placement  
+
 
 ## Static Scripts  
 
