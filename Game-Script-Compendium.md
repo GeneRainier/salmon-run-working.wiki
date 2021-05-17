@@ -28,8 +28,36 @@ The following page is a list of all of the scripts within the game and what thei
 *RandomizeColor_Interval* - Script that randomly assigns various colors and appearance features to fish.  
 
 ## GameState  
+*GameState* - A base class that defines, via abstract functions, actions the game must take when entering, maintaining, or exiting a particular state. This is essentially an outline for what a state looks like.  
+
+*PlaceState* - The initial state of the game and the state between rounds. This is the period when players can set up towers. This state simply pauses the game.
+
+*RunState* - The state that is triggered by hitting the play button. This begins the next generation of salmon swimming upstream. It also sets the game to the normal speed based on what the GameManager script says that speed should be. When a round ends, this script increments the turn count and formally ends the generation's run.  
+
+*RunStatsState* - Invokes the appearance of the stats screen at the end of a round via GameEvents.  
+
+*EndState* - The state that is entered when the game ends. This is distinct from quitting the application. This would mean a win or lose condition has been reached such as the salmon population hitting 0.
 
 ## Managers  
+*GameManager* - Script that controls the overall flow of the game including game speed, key button clicks, and transitions between states.  
+
+*ManagerIndex* - Script that includes a reference to all the managers in the game and the initialization values for towers, output files, and UI.  
+
+*GameEvents* - Script that contains definitions for the various UnityEvents that handle key transitions in the game.  
+
+*TowerManager* - Script that contains class definitions for an individual tower and the Manager itself. The Manager maintains a list of towers and can grab a towers individual cost, the tower itself, or update the color of every tower of a particular type. There is also a public enum of the various types of tower for reference by the Manager class. The Tower class includes the cost, UI, and type of the tower as well as some simple functions for enabling, disabling, and checking the cost of the tower on purchase.  
+
+*Upgrade Manager* - Script that handles all of the upgrades in the game. After an upgrade is purchased, this script makes all of the adjustments to the particular tower being upgraded in terms of tower settings and visuals. Also contains a class definition for an Upgrade type object.  
+
+*MoneyManager* - Script that handles all initializations, increases, and decreases to the player's money total as towers and upgrades are purchased.  
+
+*TimeManager* - Script that handles the speed of the game as requested by Events and the GameManager. This script defines the various speeds via an enum and has a number of simple, callable functions for setting the speed based on the UI buttons the player clicks.  
+
+*EvolutionManager* - Outdated script from earlier in the game's development that worked with the Color Manager to create different looking fish based on their genes. Will likely be revised after the main game loop is developed in April of 2022.  
+
+*ColorManager* - A script to work with EvolutionManager in making a multitude of different looking fish. Currently, does nothing.  
+
+*PlacementVisualizationManager* - For objects, such as dams, this script shows a transparent visual in the scene via the DamPlacementLocation script to show where a player may place a dam in the level.
 
 ## Other  
 
