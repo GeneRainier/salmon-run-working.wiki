@@ -20,6 +20,8 @@ Rounds in between set story events will have random events happen that affect ho
 * Random laws that shut down certain areas and all fisherman in those areas can’t fish.
 * _Shortage of Fish_: as the salmon population deplete, the prices go up for a round or two.
 * _Clean Water Act_: Triggers when you have at least one factory that has been killing fish due to its pollution spot. Causes the factory to shut down for a turn and costs money.
+* _Food Shortage_: there is no food left, so the number of offspring that are produced is halved that round (the number per pair goes from like 2-7 offspring to 1-4).
+* _Toxic Spot_: An area near the nesting grounds becomes toxic. Whenever a fish enters the spot, there is a chance that it will die. This rate is 0.2.
 
 ## Permits and Rules
 You have the ability to pass your own permits and rules as it relates to this river. This is the theme for the “upgrades” in the game. For example, the upgrade that lets you remove sea lions for more rounds is a law you pass that lets people shoot sealions.
@@ -74,7 +76,32 @@ _Upgrade Button_: This opens the upgrade store. This is only accessible during t
 _Clicking on a Tower_: Shows its radius if it has any. Also shows its “stats” if it has any.  
 _Random Event Popups_: Whenever a random environmental event happens or a new tower spawns, there will be a UI popup with a name and a brief description of what happened. There will also be popups if the effect goes away.
 
-# Random Mechanics
+# Additional Mechanics
+_Question/fact Popups_: Random facts and questions to help the player learn more about biology, genetics, and evolution.  
+* _Questions_: every so many rounds, a question will pop up related to something they just did for the story. This will help the player to learn more about the science that is happening within the game. Whether they get the question wrong or write, they will continue forward after a brief explanation about the question's answer is given.  
+* _Fact Popups_: on a small part of the screen, random interesting facts will scroll through as the player is waiting in the run move. They will also appear during any load screens the game might have. This provides some interesting things to read and learn about while playing through the game.  
+  
+_Upgrading_: Provides a system for improving certain towers.  
+* Themed as rules and permits you create that cause towers to have new and improved effects.  
+* Becomes accessible once you have placed a tower that can be “upgraded” or once certain story events have occurred.  
+  
+_Tutorial Helper_: Provides advice and help on what all the stuff does at the start of the game in a step by step process.  
+* “Town notices” and other rangers helping you out in your new job.  
+* Guides you through a couple rounds of placing towers like the fisherman and the ranger. Also guides you through a random environmental effect that happens. Will also pop up for things like the upgrade system when that is unlocked and the hatchery when that is unlocked, to help the player through new content.  
+  
+_Nesting Grounds_:  
+* There is a max number of nesting sites in each nesting ground. Each nesting site can hold one male and one female.  
+* This max number is the “carrying capacity” for the population.  
+* The total number of spots for males and females is calculated, then when fish make it to the end, their gender is identified and as long as there are spots available, they survive, and one spot is taken away for that gender.  
+* Once all the fish have made it to the end or died, then they are randomly paired together. They then produce offspring.  
+  
+_Carrying Capacity_:  
+* There is a maximum amount of fish that the population can handle. This is called a Carrying Capacity in the game.  
+* In the game, the ‘carrying capacity” is an environmental effect that happens that will cause the population to tank. In the simulation the number of nesting sites is the carrying capacity.  
+* In the simulation, the nesting sites have a maximum number of spots, and once the population reaches this number, they can’t go past this.  
+* In the game, once the population reaches a certain number, an environmental event triggers. This event causes lots of fish to die and the population to tank.  
+
+
 # Towers
 # Upgrades
 # Environmental Effects
