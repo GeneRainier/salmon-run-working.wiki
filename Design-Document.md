@@ -41,7 +41,39 @@ The goal of the player is typically to keep the salmon population in balance whi
 2. _Level Based System_: the player is aiming to keep the population within an acceptable range as well as generate a high enough profit by the end of level (when all the rounds have finished).
 
 # Phases
+## Placement Phase 
+_Overview_: This is the time to place new towers, upgrade existing towers, look at goals, and otherwise plan your next run.  
+_Uses_: Pretty much everything can be done in this phase:  
+* Towers are placeable.  
+* Upgrades and the upgrade store are accessible.  
+* Can look at other menus like the help screen or pause screen  
+## Run Phase
+_Overview_: This is the phase where the fish population makes their journey to the spawning grounds. This phase is pretty much observation only.  
+_Uses_: Not much can be done during this phase. This is for watching how the population changes.  
+* Towers are NOT placeable.  
+* Upgrades and the store are NOT accessible.  
+* Can only access the pause screen.  
+## Review Phase
+_Overview_: This is at the end of the run phase, when the stats for the population appear, such as the sizes of the fish that survived, the number that survived, and how many offspring were produced.  
+_Uses_: Used to review what happened to your population with the current towers you have placed. Provides a variety of information.  
+* Parents: Number of each size.
+* Offspring: Number of each size, number male and female.
+* Number of fish that survived.
+* Number of fish that reproduced.
+
 # Controls
+_Run (Play)_: Starts the run phase. Should be clicked when the player is done placing any towers they want to place and/or upgrading towers.  
+_Fast Forward_: This speeds up the fish movement during the run phase. Used to reduce the overall run time.  
+_Skip_: Used to skip the whole run phase altogether. Everything still happens as if the run phase had occurred, the player just doesn’t have to sit through it.  
+_Pause_: Pauses the run phase. Everything pauses, including animations.  
+_Stop_: Ends the game.  
+_Bottom Tower Tray_: Holds all the different towers you can buy and place. Hover over the tower icon to see what it does and how much it costs. If you can’t afford it, it will be grayed out and say “can’t afford” and its price.  
+* _Upgrade Switch Buttons_: Certain towers that have upgrades, like the ladder, will have smaller buttons that open a panel. The panel lets you switch which upgrade you have in use in the game.  
+  
+_Upgrade Button_: This opens the upgrade store. This is only accessible during the placement phase, otherwise it will be grayed out and say “can’t be used now.” Will also not be accessible until you have placed a tower that can be upgraded.  
+_Clicking on a Tower_: Shows its radius if it has any. Also shows its “stats” if it has any.  
+_Random Event Popups_: Whenever a random environmental event happens or a new tower spawns, there will be a UI popup with a name and a brief description of what happened. There will also be popups if the effect goes away.
+
 # Random Mechanics
 # Towers
 # Upgrades
