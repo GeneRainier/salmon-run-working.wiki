@@ -101,8 +101,68 @@ _Carrying Capacity_:
 * In the simulation, the nesting sites have a maximum number of spots, and once the population reaches this number, they can’t go past this.  
 * In the game, once the population reaches a certain number, an environmental event triggers. This event causes lots of fish to die and the population to tank.  
 
-
 # Towers
+## Angler  
+* _Overview_: Catch fish that get too close based on three different catch rates based on the size of the fish (small, medium and large). When they catch a fish, the angler generates an amount of money based on the size of the fish.
+* _Tower Use_: Main way of generating money and can do a good job of controlling the fish population. They, however, fish at equal size rates, so no not change the population size at all.
+* _How it Works_: If there is a fish within the angler's radius, and the angler is not trying to catch a fish, it will attempt to catch the fish. It will determine what size the fish is, then it will randomly pick a number. If the number is within its catch rate for that fish size, it will start catching the fish. The time it takes and the number of times it flashes is determined in Unity. Once it has finished trying to catch the fish (whether it is successful or not), it will then wait a few more seconds before attempting to catch a fish again if there is one in its radius.
+* _Tower Cost_: 10$
+* _Radius_: 3x base radius size.
+* _Effects_: Create a green line that looks like a fish line with a little bouie at the end that connects to the fish it is trying to catch. The line will flash green or red depending on if the catch is successful or not. The fish will flash white and a little splash VFX will happen around the fish during this process.
+* _Catch Rates (all 3)_: 0.5
+* _Money Rates_: 1$ per pound
+    * Small: 2$
+    * Medium: 6$
+    * Large: 9$
+  
+* _Upgrade_: More experience: attempt to catch more frequently.
+* _Animation_: Have an option to stand still; Start cast when fishing attempt is made.
+
+## Ranger
+* _Overview_: Manages the anglers’ catch rates in a certain range. This reduces the number of fish of some sizes being caught while increasing the catch rates of others.
+* _Tower Use_: Used to control the fisherman and have them be selective about the sizes of fish caught. If the size of the fish matters in the game somehow, then this tower can be used to swap the population in a certain direction, whether that is reducing its size or increasing it. It does cost a small amount of money each round to “pay” the rangers to do their work.
+* _How it Works_: Applies a new catch rate for each size to the angler. There is also a rate for how likely the ranger is to affect the fisherman (not sure if we need this).
+* _Round Tax Rate_: $10
+* _Tower Cost_: $30
+* _Radius_: 20x base size
+* _Effects_: A dotted yellow line will connect the ranger to each fisherman in its radius that is being affected by it. Each fisherman base will also flash yellow if it's being affected by the ranger.
+* _Catch Rate Changes_:
+    * Small: 0.1
+    * Medium: 0.4
+    * Large: 0.8
+  
+* _Animation_: Have an option to stand still; Start cast when fishing attempt is made.
+* _Upgrades_: Changes in effect ranger (based on fishing regulations).
+
+## Dam
+* _Overview_: Blocks a portion of the river with a dam. This generates a large sum of money each round, but without a ladder will kill off a large number of fish due to blocking the path to the spawning grounds.
+* _Tower Use_: Used to generate a large amount of money. May also be used to power other towers. Can also be used to drastically decrease the fish population if necessary.
+* _How it Works_: When the fish gets to the dam, it will attempt to cross it once. It will generate a random number, and if that number is within the cross rate for its size, it will then roll a random number within a wait time range to determine how long it takes to cross. Once the time is up, it will cross. If it fails to cross the dam, it will become “stuck”, meaning it is no longer considered part of the living salmon population, but it is still visible.
+* _Tower Cost_: $200
+* _Effects_: Small radius around the front of the tower to signify when fish have entered its effect. Radius color is orange. Fish should change color if they become stuck.
+* _Money Rate_: 100$ per round.
+* _Pass Rate_: 0.25
+
+## Ladder
+* _Overview_: Can be added to a dam to allow more fish of certain sizes pass by a dam. There are various kinds of ladder that can be purchased in the Upgrade menu which focus on different distributions of fish.
+* _Tower Use_: Used to keep the population from dying due to the dam.
+* _How it Works_: When applied, it sets new cross rates for all the sizes. Uses the same time process with determining how long it takes the fish to cross as the dam.
+* _Tower Cost_: $500
+* _Effects_: Changes the radius color of the dam from orange to green.
+* _Pass Rate Changes_:
+    * Small: 0.25
+    * Medium: 0.5
+    * Large: 0.75
+
+## Sealion
+* _Overview_: Appears 3 turns after the dam has been placed in the game, 3 turns after the ladder is placed in the simulation. This eats a massive amount of fish and has a major impact on the population. They are selective towards the sex of the fish. Is NOT placed, simply appears after the dam.
+* _Timeline_: One appears 3 turns after the dam is placed. A second one appears 3 turns after the salmon ladder is placed for the first time. A third one appears 9 turns after the salmon ladder was placed.
+* _Tower Use_: This is a major negative effect for the player, and something that they have to work around the rest of the game.
+* _How it Works_: For every fish that enters its radius, it attempts to catch and eat it.
+* _Catch rates_:
+    * Female: 0.2
+    * Male: 0.5
+
 # Upgrades
 # Environmental Effects
 # Long Term Alterations
