@@ -25,6 +25,20 @@ Rounds in between set story events will have random events happen that affect ho
 You have the ability to pass your own permits and rules as it relates to this river. This is the theme for the “upgrades” in the game. For example, the upgrade that lets you remove sea lions for more rounds is a law you pass that lets people shoot sealions.
 
 # Game Goals
+The goal of the game is to teach players about sustainability, specifically maximum sustainable yield. It is also designed to teach about evolution and genetics, and how events in a population can cause shifts in the population dynamics.  
+The goal of the player is typically to keep the salmon population in balance while also maintaining a good rating with your job.
+
+## Lose Conditions
+1. The Ecological integrity of the river acts as a health bar for the player. If the population is too large, then the Ecological integrity will degrade with each passing round that the population is not brought under control.  
+    * Cause habitat loss due to overeating or water chemistry. 
+    * If the population ever reaches zero, then the population has gone extinct and the player loses as well.
+2. Job integrity also acts as a health bar for the player. If they don’t complete tasks on time or follow an event that happens, the rating will drop.
+    * If the rating ever reaches zero, the player is fired and the player loses the game.
+
+## Win Conditions
+1. _Story system_: There is a set series of story events that happen every few rounds. These events progressively make the game more difficult.
+    * The game will either have a set ending with the story, in which the player has won, or there will be an endless mode, with no real “win condition”. Instead the player will continue on with increasingly difficult random events happening every round, until they eventually lose.
+2. _Level Based System_: the player is aiming to keep the population within an acceptable range as well as generate a high enough profit by the end of level (when all the rounds have finished).
 
 # Phases
 # Controls
