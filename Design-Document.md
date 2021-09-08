@@ -29,10 +29,10 @@ The goal of the game is to teach players about sustainability, specifically maxi
 The goal of the player is typically to keep the salmon population in balance while also maintaining a good rating with your job.
 
 ## Lose Conditions
-1. The Ecological integrity of the river acts as a health bar for the player. If the population is too large, then the Ecological integrity will degrade with each passing round that the population is not brought under control.  
+1. _Ecological Integrity_: The ecological integrity of the river acts as a health bar for the player. If the population is too large, then the Ecological integrity will degrade with each passing round that the population is not brought under control.  
     * Cause habitat loss due to overeating or water chemistry. 
     * If the population ever reaches zero, then the population has gone extinct and the player loses as well.
-2. Job integrity also acts as a health bar for the player. If they don’t complete tasks on time or follow an event that happens, the rating will drop.
+2. _Job Integrity_: Job integrity also acts as a health bar for the player. If they don’t complete tasks on time or follow an event that happens, the rating will drop.
     * If the rating ever reaches zero, the player is fired and the player loses the game.
 
 ## Win Conditions
