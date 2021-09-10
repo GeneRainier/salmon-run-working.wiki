@@ -163,6 +163,41 @@ _Carrying Capacity_:
     * Female: 0.2
     * Male: 0.5
 
+## Hatchery
+* _Overview_: Adds new fish to the population. Can only be placed if you have a dam, since the dam is what powers the tower. However fish from the hatchery have a harder time surviving the river.
+* _Tower Use_: Used to add more fish to the population, meaning that a player can catch more fish and gain more money per round from the population while maintaining its size.
+* _How it Works_: Adds 50 new fish to the population at the start of each round. Each fish also has a gene (or lack thereof) that makes them worse at surviving the journey.
+    * Potential Downsides:
+        * Less Food
+        * New Diseases
+        * Poorer Genes
+* _Tower Cost_: $1000
+* _New Trait Purchases_: Buying the hatchery also unlocks a trait menu where you can purchase new traits to introduce into your population. When selecting what fish are produced from the hatchery every round, you may select one category from each trait (such as small from the size trait). You may change what category you have selected each round during the placement phase. You select what category you want for each trait that you have added to the population (color, fin size, nose size, etc.).
+
+## Logging Area
+* _Overview_: Produces money for you, but creates soil erosion near the river, which makes it harder for salmon to survive the journey.
+* _Tower Use_: Helps produce a lot more money, but at the cost of killing fish randomly as they pass through the spot.
+* _How it Works_: Wherever you place the tower, a vertical slice (or just a circle) of the river will become “polluted”. When fish pass through, they generate a random number, and if that is within the death range, they will die.
+* _Tower Cost_: $1500
+* _Money Rate_: $500 per round
+* _Death rates_: 0.3
+* _Possible Upgrade_: Produces more money and reduces the pollution (aka the death rate of the spot). This will make it less likely to trigger the clean water act.
+
+## Boats
+* _Overview_: Acts like a fisherman, but catches more fish. It also generates more money per catch. However, it has a maintenance fee to pay for the boat to fish.
+* _Tower Use_: Used to catch more fish each round and make more money overall.
+* _How it Works_: Can only be placed at the mouth of the river and in the sea. They will randomly roam around the area. It will attempt to catch a fish every 3 seconds. It can catch up to 3 fish at once. 
+* _Tower Cost_: $500
+* _Round Tax Rate_: $50
+* _Money Rate_: 2$ per pound
+    * Small: $4
+    * Medium: $12
+    * Large: $18
+* _Catch Rate_:
+    * Small: 0.6
+    * Medium: 0.6
+    * Large: 0.6
+
 # Upgrades
 # Environmental Effects
 # Long Term Alterations
