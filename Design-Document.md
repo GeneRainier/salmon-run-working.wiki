@@ -250,4 +250,26 @@ _Carrying Capacity_:
         * Number of sea lions: 3
 
 # Environmental Effects
-# Long Term Alterations
+Random environmental events/other towers that occur naturally (like sealions) that will increase the difficulty of keeping the population alive over time. Some environmental effects happen randomly, like natural disasters.
+
+## Sealion 
+Appears 3 rounds after you place the dam, eats a lot of fish every round. Described in **Existing Towers**.
+
+## Bald Eagle/Osprey
+* _Overview_: Catch fish like sealion, but the influence is fish color. They only appear upstream, and their radius can not overlap the radius of an angler, ranger, or other tower. Just has a random chance to appear.
+* _Tower Use_: Used to randomly feed on fish and/or select for fish color. They can be gotten rid of by placing a tower within the radius of this tower.
+* _How it Works_: Acts just like the fisherman. When a fish enters its radius, it attempts to catch the fish. Then it has a 3 second cool down. It’s radius can’t overlap with other towers, except for another Eagle/Bear.
+* _Catch Rate_:
+    * Red: 0.8
+    * Pink: 0.6
+    * Brown: 0.3
+
+## Natural Disasters
+Things like storms, drought, algae blooms, dam/ladder damage etc.
+* _Drought_: Drought means that certain areas become impassable by salmon and they die. Small spots (nodes) become impassable on the map. Only smaller fish can get through (only affecting areas on the upper end of the river, such as tributaries).
+* _Flood_: 
+* _Overheat_: 
+* _Cold_: 
+* _Disease_: A disease spreads amongst the population, your starting population is reduced before the run phase begins.
+* _Algae Blooms_: Create a toxic spot at the mouth of the river, when fish pass through it, there is a 0.5 chance they die.
+* _Dam/Ladder Damage_: 
