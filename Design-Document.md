@@ -199,5 +199,55 @@ _Carrying Capacity_:
     * Large: 0.6
 
 # Upgrades
+## Anglers
+* _Overview_: Available in the upgrade menu, this increases the “skill” of the fisherman, allowing them to catch fish at a better rate.
+* _Upgrade Use_: Used to increase the likelihood that the fisherman will catch a fish he is attempting to catch.
+    * **Works on a single fisherman for game, all of them for simulation**
+* _How it Works_: Each upgrade reduces the amount of time (timePerApplyEffect) it takes a fisherman to catch a fish, as well as reducing the number of flashes the fish makes before being caught.
+* _Upgrade Cost_: $100
+* _Catch Rate Changes_: decrease the amount of time it takes to catch a fish.
+
+## Rangers
+* _Overview_: Available in the upgrade menu, this determines how many fish fisherman can catch and what sizes they go for. Can be changed every round.
+* _Upgrade Use_: Used to help change the fish size populations to match certain story goals. Also used to help regulate fishermen when they are catching too many fish or the population size drops.
+* _How it Works_: It sets new catch rates for fishermen within its effect radius. Also sets a catch limit to fishermen in its radius when applicable.
+* _Upgrade Cost_: $150
+
+## Salmon Ladders
+* _Overview_: Change the type of ladder that is used to get fish to cross the dam safely. Different upgrades have different effects on the sizes of the fish that can cross and how effective they are at crossing.
+* _Upgrade Use_: With upgrades purchased, allows you to change the number of each size of fish in the population by changing the ladder you are using.
+* _How it Works_: Disables the current salmon ladder and sets a new one in its place.
+* _Upgrade Cost_: $1500
+* _Upgrade Types_:
+    * Salmon Ramp:
+        * Small: 0.5
+        * Medium: 0.75
+        * Large: 0.25
+    * Salmon Elevator:
+        * Small: 0.5
+        * Medium: 0.75
+        * Large: 0.25
+
+## Animal Deterrent
+* _Overview_: Sealion deterrents get rid of the sea lion for a certain number of rounds, depending on the type used.
+* _Use_: Used to get rid of the sealion for a bit and reduce its effect on the population if the population is starting to die out. These, however, are temporary towers, they only last a certain number of rounds before the sealion comes back and you have to use another one.
+* _Upgrade Types_:
+    * Sounds:
+        * Cost: $50
+        * Time: 1 round, catch rate reduced by 12% after they reappear.
+        * Number of sea lions: 1
+    * Fireworks / Bombs:
+        * Cost: $100
+        * Time: 2 rounds, catch rate reduced by 25% after they reappear.
+        * Number of sea lions: 1
+    * Rubber Bullets:
+        * Cost: $200
+        * Time: 3 rounds, catch rate reduced by 50% after they reappear.
+        * Number of sea lions: 1
+    * Sounds:
+        * Cost: $300
+        * Time: 3 rounds, catch rate reduced by 75% after they reappear.
+        * Number of sea lions: 3
+
 # Environmental Effects
 # Long Term Alterations
