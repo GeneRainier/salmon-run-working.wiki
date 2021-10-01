@@ -40,7 +40,7 @@ The goal of the player is typically to keep the salmon population in balance whi
 ## Win Conditions
 1. _Story system_: There is a set series of story events that happen every few rounds. These events progressively make the game more difficult.
     * The game will either have a set ending with the story, in which the player has won, or there will be an endless mode, with no real “win condition”. Instead the player will continue on with increasingly difficult random events happening every round, until they eventually lose.
-2. _Level Based System_: the player is aiming to keep the population within an acceptable range as well as generate a high enough profit by the end of level (when all the rounds have finished).
+2. _Level Based System_: The player is aiming to keep the population within an acceptable range as well as generate a high enough profit by the end of level (when all the rounds have finished). This range is based upon the highest sustainable yield of a given river and is meant to represent the best potential mixture of human activity in fishing and affecting the population with the natural ecology of the river.
 
 # Phases
 ## Placement Phase 
