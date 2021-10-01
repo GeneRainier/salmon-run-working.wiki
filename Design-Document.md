@@ -267,9 +267,8 @@ Appears 3 rounds after you place the dam, eats a lot of fish every round. Descri
 ## Natural Disasters
 Things like storms, drought, algae blooms, dam/ladder damage etc.
 * _Drought_: Drought means that certain areas become impassable by salmon and they die. Small spots (nodes) become impassable on the map. Only smaller fish can get through (only affecting areas on the upper end of the river, such as tributaries).
-* _Flood_: 
-* _Overheat_: 
-* _Cold_: 
+* _Flood_: The water level of the river has risen with recent rainfall resulting in fewer places for angler's to fish. Any anglers along the lowest elevations will be unable to catch anything during this turn.
+* _Overheat_: Due to a mixture of heat waves and low rainfall, the salmon population is developing lesions and white fungus resulting in death. The population has been stunted this turn regardless of the prior population.
 * _Disease_: A disease spreads amongst the population, your starting population is reduced before the run phase begins.
 * _Algae Blooms_: Create a toxic spot at the mouth of the river, when fish pass through it, there is a 0.5 chance they die.
-* _Dam/Ladder Damage_: 
+* _Dam/Ladder Damage_: The ladder and / or dam have been damaged by recent weather, wear, and tear. They are no longer up to code and the salmon are unable to get past as effectively. The player must spend $100 to repair the damage.
