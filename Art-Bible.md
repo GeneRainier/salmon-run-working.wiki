@@ -1,0 +1,1 @@
+This section of the wiki is aimed at articulating the various artistic inspirations that have driven the creation of Salmon Run.
