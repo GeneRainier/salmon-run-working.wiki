@@ -3,28 +3,28 @@ You just became manager over the river ecosystem. Your job is to manage the salm
 
 ## Story Events
 The game contains a series of events that progressively make the game harder and introduce new laws, environmental events, and towers. Some of these events include:  
-* _Open for Fishing_: Can place anglers
+* _Open for Fishing_: Can place anglers along the river.
 * _Wrong fish_: Angels are catching fish that are too young. Need rangers to monitor the size of the fish that are caught. Have to place at least one ranger.
-* _Water Power_: the government would like to develop a small village nearby. However they need a source of electricity. You must build a dam.
+* _Water Power_: The government would like to develop a small village nearby. However they need a source of electricity. You must build a dam.
 * _Danger of the Dam_: There is a lawsuit against the dam for its harm on the fish population. Lawsuit backed by several conservation groups and native groups. You must start fixing the dam or it will be removed. You have 3 turns to place a salmon ladder before the dam will be destroyed.
-* _Sneaky Sealion_: a sealion appears! They found their way to the dam and are eating all the fish!
-* _A Town Appears_: a town is built due to the dam. Salmon has become a delicacy. You must catch a certain amount of fish this round to proceed each round now.
+* _Sneaky Sealion_: A sealion appears! They found their way to the dam and are eating all the fish!
+* _A Town Appears_: A town is built due to the dam. Salmon has become a delicacy. You must catch a certain amount of fish this round to proceed each round now.
 * _We Need More Fish!_: The fish population is low and people want more salmon. You must place at least one hatchery this turn.
 * _Expansion, Expansion, Expansion_: With expansion comes the need for more goods and services. You must place at least one factory this turn.
 * _More Goods_: A factory appears near the river. However they are harming the river.
 * _Boat Expansion_: The government would like to encourage the expansion of merchant ships. You must place at least one boat in the ocean.
 
 ## Random Events
-Rounds in between set story events will have random events happen that affect how you play the round. These can be anything from environmental to political. Some of these events include:
-* Random laws that restrict how much fish fisherman and boats can catch.
-* Random laws that shut down certain areas and all fisherman in those areas can’t fish.
-* _Shortage of Fish_: as the salmon population deplete, the prices go up for a round or two.
+Rounds in between set story events will have random events happen that affect how you play the round. These will be shown to the player between each generation of fish once they have finished their run in a roguelike fashion. Three stakeholders will appear with one of their proposals for the player to select. When the player selects them, they will enter the normal placement phase with the new modifiers in effect. Some of these policies include:
+* Random laws that restrict how many fish anglers and boats can catch.
+* Random laws that shut down certain areas and all fisherman in those areas cannot fish.
+* _Shortage of Fish_: As the salmon population deplete, the prices go up for two rounds and will generate more money.
 * _Clean Water Act_: Triggers when you have at least one factory that has been killing fish due to its pollution spot. Causes the factory to shut down for a turn and costs money.
-* _Food Shortage_: there is no food left, so the number of offspring that are produced is halved that round (the number per pair goes from like 2-7 offspring to 1-4).
+* _Food Shortage_: There is no food left, so the number of offspring that are produced is halved that round (the number per pair goes from 2-7 offspring to 1-4).
 * _Toxic Spot_: An area near the nesting grounds becomes toxic. Whenever a fish enters the spot, there is a chance that it will die. This rate is 0.2.
 
 ## Permits and Rules
-You have the ability to pass your own permits and rules as it relates to this river. This is the theme for the “upgrades” in the game. For example, the upgrade that lets you remove sea lions for more rounds is a law you pass that lets people shoot sealions.
+You have the ability to pass your own permits and rules as it relates to this river. This is the theme for the “upgrades” in the game. For example, the upgrade that lets you remove sea lions for more rounds is a law you pass that lets people shoot sealions. Another variant is the ability to adjust certain aspects of the salmon ladders connected to dams such as the depth of ladder pools, the incline of the ramp, or the speed at which the elevator runs. 
 
 ## Columbia River 3 Part Narrative
 _Phase 1_: Tutorial and first third of the river (from the ocean to the dam location). The player is introduced to the mechanics of the game via a number of simple objectives like placing anglers and rangers. The dam is finally placed at the end of this phase in response to requests for hydropower from nearby towns. A few random natural events have the chance to occur if the player decides to skip any of these small objectives, extending the phase. This will likely be 5 rounds long.
@@ -257,10 +257,10 @@ _Carrying Capacity_:
         * Number of sea lions: 3
 
 # Environmental Effects
-Random environmental events/other towers that occur naturally (like sealions) that will increase the difficulty of keeping the population alive over time. Some environmental effects happen randomly, like natural disasters.
+Random environmental events/other towers that occur naturally (like sealions) that will increase the difficulty of keeping the population alive over time. Some environmental effects happen randomly, like natural disasters, while others may be the result of towers placed or enacted by the player, such as factories.
 
 ## Sealion 
-Appears 3 rounds after you place the dam, eats a lot of fish every round. Described in **Existing Towers**.
+Appears 3 rounds after you place the dam, eats a lot of fish every round with a preference for female fish. Described in **Existing Towers**.
 
 ## Bald Eagle/Osprey
 * _Overview_: Catch fish like sealion, but the influence is fish color. They only appear upstream, and their radius can not overlap the radius of an angler, ranger, or other tower. Just has a random chance to appear.
